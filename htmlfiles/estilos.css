@@ -1,0 +1,19 @@
+body {
+    background-color: aqua;
+    display: flex;
+    flex-direction: column;
+    align-items: center;     
+    justify-content: center; 
+    height: 100vh;           
+    margin: 0;
+}
+h1 {
+    align-items: center;
+    text-align: center;
+}
+form {
+    width: 450px;
+    margin: 0 auto;
+    background-color: crimson;
+}
+
